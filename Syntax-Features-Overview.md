@@ -13,18 +13,36 @@
 | Feature                              | Syntax Example               | Status |
 | ------------------------------------ | ---------------------------- | ------ |
 |                                      |                              |        |
-| Function Declarations                | `func`                       | 👌     |
+| **Function Declarations**            | `func`                       | 👌     |
 |                                      |                              |        |
-| Variable Declarations                | `let`, `const`               | 👌     |
+| **Variable Declarations**            | `let`, `const`               | 👌     |
 |                                      |                              |        |
-| Class Declarations                   | `class`                      | 👌     |
+| **Class Declarations**               | `class`                      | 👌     |
 | Class Instance Variable Declarations |                              | 👌     |
 | Class Instance Method Declarations   |                              | 👌     |
 | Static Class Variable Declarations   | `static let`, `static const` | ⌛      |
 | Static Class Method Declarations     | `static func`                | ⌛      |
+| Operator Overload Declarations       |                              | ⌛      |
 |                                      |                              |        |
 | **CONTROL FLOW**                     |                              |        |
 | Conditionals                         | `if`, `else if`, `else`      | ⚒      |
 | For Loops                            | `for`                        | ⌛      |
 | Switch Statements                    | `switch ... case`            | ⌛      |
-
+|                                      |                              |        |
+| **EXPRESSIONS**                      |                              |        |
+| Binary Operations                    |                              | ⚒      |
+| Unary Operations                     |                              | ⚒      |
+| Function Calls                       |                              | ⌛      |
+| Property Access                      |                              | ⌛      |
+|                                      |                              |        |
+| **LITERALS**                         |                              |        |
+| String Literals                      |                              | ⌛      |
+| Numeric Literals                     |                              | ⌛      |
+| Array Literals                       |                              | ⌛      |
+|                                      |                              |        |
+| **TYPES**                            |                              |        |
+| Array Type Expressions               | `Int[]`, `String[]`, …       | ⌛      |
+| Type Aliases                         |                              | ⌛      |
+|                                      |                              |        |
+| **POLYMORPHISM**                     |                              | ⌛      |
+|                                      |                              |        |

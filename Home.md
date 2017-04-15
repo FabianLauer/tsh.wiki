@@ -1,3 +1,3 @@
 Welcome to the tsh wiki!
 
-- [Syntax Features](../Syntax-Features-Overview)
+- [Syntax Features](Syntax-Features-Overview)

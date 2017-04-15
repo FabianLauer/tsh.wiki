@@ -20,7 +20,7 @@
 | **Class Declarations**               | `class`                      | 👌     |
 | Class Instance Variable Declarations |                              | 👌     |
 | Class Instance Method Declarations   |                              | 👌     |
-| Static Class Variable Declarations   | `static let`, `static const` | ⌛      |
+| Static Class Variable Declarations   | `static let`, `static const` | ⚒      |
 | Static Class Method Declarations     | `static func`                | ⌛      |
 | Operator Overload Declarations       |                              | ⌛      |
 |                                      |                              |        |

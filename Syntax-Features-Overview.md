@@ -41,6 +41,9 @@
 | Numeric Literals                     |                              | ⌛      |
 | Array Literals                       |                              | ⌛      |
 |                                      |                              |        |
+| **PACKAGES**                         |                              |        |
+| Import Statements                    |                              | ⌛      |
+|                                      |                              |        |
 | **TYPES**                            |                              |        |
 | Array Type Expressions               | `Int[]`, `String[]`, …       | ⌛      |
 | Type Aliases                         |                              | ⌛      |

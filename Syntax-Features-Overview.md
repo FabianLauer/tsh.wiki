@@ -22,7 +22,7 @@
 | Class Instance Method Declarations   |                              | 👌     |
 | Static Class Variable Declarations   | `static let`, `static const` | ⚒      |
 | Static Class Method Declarations     | `static func`                | ⌛      |
-| Class Access Modifiers               | `private`, `protected`       | ⚒      |
+| Class Access Modifiers               | `private`, `protected`       | ⌛      |
 | Operator Overload Declarations       |                              | ⌛      |
 |                                      |                              |        |
 | **CONTROL FLOW**                     |                              |        |

@@ -1,5 +1,5 @@
 
-
+The following table lists available syntax features and the current status of their implementation in the parser.
 
 
 👌 on master, stable

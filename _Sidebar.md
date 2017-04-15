@@ -1,1 +1,1 @@
-[Try the DEMO](https://fabianlauer.github.io/tsh/)
+[Try it here!](https://fabianlauer.github.io/tsh/)

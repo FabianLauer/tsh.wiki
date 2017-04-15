@@ -34,7 +34,7 @@
 | Binary Operations                    |                              | ⚒      |
 | Unary Operations                     |                              | ⚒      |
 | Function Calls                       |                              | ⌛      |
-| Property Access                      |                              | ⌛      |
+| Property Access                      |                              | ⚒      |
 |                                      |                              |        |
 | **LITERALS**                         |                              |        |
 | String Literals                      |                              | ⌛      |

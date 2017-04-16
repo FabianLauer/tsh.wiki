@@ -32,10 +32,10 @@ The following table lists available syntax features and the current status of th
 | Switch Statements                    | `switch ... case`            | ⌛      |
 |                                      |                              |        |
 | **EXPRESSIONS**                      |                              |        |
-| Binary Operations                    |                              | ⚒      |
-| Unary Operations                     |                              | ⚒      |
-| Function Calls                       |                              | ⌛      |
-| Property Access                      |                              | ⚒      |
+| Binary Operations                    | `a + b`, `2 * 3`, `a = b`    | ⚒      |
+| Unary Operations                     | `a++`                        | ⚒      |
+| Function Calls                       |                              | ⌛     |
+| Property Access                      | `a.b.c`                      | ⚒      |
 |                                      |                              |        |
 | **LITERALS**                         |                              |        |
 | String Literals                      |                              | ⚒      |

@@ -42,7 +42,7 @@ The following table lists available syntax features and the current status of th
 | Array Literals                       |                              | ⌛      |
 |                                      |                              |        |
 | **PACKAGES**                         |                              |        |
-| Import Statements                    |                              | ⌛      |
+| Basic Import Statements              |                              | ⚒      |
 |                                      |                              |        |
 | **TYPES**                            |                              |        |
 | Array Type Expressions               | `Int[]`, `String[]`, …       | ⌛      |

@@ -43,6 +43,7 @@ The following table lists available syntax features and the current status of th
 |                                      |                              |        |
 | **PACKAGES**                         |                              |        |
 | Basic Import Statements              |                              | ⚒      |
+| Basic Export Statements              |                              | ⚒      |
 |                                      |                              |        |
 | **TYPES**                            |                              |        |
 | Array Type Expressions               | `Int[]`, `String[]`, …       | ⌛      |

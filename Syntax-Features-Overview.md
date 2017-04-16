@@ -37,8 +37,8 @@ The following table lists available syntax features and the current status of th
 | Property Access                      |                              | ⚒      |
 |                                      |                              |        |
 | **LITERALS**                         |                              |        |
-| String Literals                      |                              | ⌛      |
-| Numeric Literals                     |                              | ⌛      |
+| String Literals                      |                              | ⚒      |
+| Numeric Literals                     |                              | ⚒      |
 | Array Literals                       |                              | ⌛      |
 |                                      |                              |        |
 | **PACKAGES**                         |                              |        |

@@ -14,7 +14,7 @@ The following table lists available syntax features and the current status of th
 | ------------------------------------ | ---------------------------- | ------ |
 |                                      |                              |        |
 | **Function Declarations**            | `func name() { ... }`        | 👌     |
-| Anonymous Function Expessions        | `func () { ... }`            | ⌛     |
+| (Anonymous) Functions as Expessions  | `func () { ... }`            | ⌛     |
 |                                      |                              |        |
 | **Variable Declarations**            | `let`, `const`               | 👌     |
 |                                      |                              |        |

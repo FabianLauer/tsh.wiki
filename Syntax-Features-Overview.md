@@ -13,7 +13,8 @@ The following table lists available syntax features and the current status of th
 | Feature                              | Syntax Example               | Status |
 | ------------------------------------ | ---------------------------- | ------ |
 |                                      |                              |        |
-| **Function Declarations**            | `func`                       | 👌     |
+| **Function Declarations**            | `func name() { ... }`        | 👌     |
+| Anonymous Function Expessions        | `func () { ... }`            | ⌛     |
 |                                      |                              |        |
 | **Variable Declarations**            | `let`, `const`               | 👌     |
 |                                      |                              |        |

@@ -21,6 +21,7 @@ The following table lists available syntax features and the current status of th
 | **Class Declarations**               | `class`                      | 👌     |
 | Class Instance Variable Declarations |                              | 👌     |
 | Class Instance Method Declarations   |                              | 👌     |
+| Init Methods                         |                              | ⌛      |
 | Static Class Variable Declarations   | `static let`, `static const` | ⚒      |
 | Static Class Method Declarations     | `static func`                | ⌛      |
 | Class Access Modifiers               | `private`, `protected`       | ⌛      |
@@ -34,7 +35,7 @@ The following table lists available syntax features and the current status of th
 | **EXPRESSIONS**                      |                              |        |
 | Binary Operations                    | `a + b`, `2 * 3`, `a = b`    | ⚒      |
 | Unary Operations                     | `a++`                        | ⚒      |
-| Function Calls                       | `fn()`, `fn(a, b, c)`, ...   | ⌛     |
+| Function Calls                       | `fn()`, `fn(a, b, c)`, ...   | ⚒      |
 | Property Access                      | `a.b.c`                      | ⚒      |
 | Expression Lists                     | `a, b`, `1, 2, 3`, ...       | ⚒      |
 |                                      |                              |        |

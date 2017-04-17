@@ -36,6 +36,7 @@ The following table lists available syntax features and the current status of th
 | Unary Operations                     | `a++`                        | ⚒      |
 | Function Calls                       | `fn()`, `fn(a, b, c)`, ...   | ⌛     |
 | Property Access                      | `a.b.c`                      | ⚒      |
+| Expression Lists                     | `a, b`, `1, 2, 3`, ...       | ⚒      |
 |                                      |                              |        |
 | **LITERALS**                         |                              |        |
 | String Literals                      | `""`, `"text"`, ...          | ⚒      |

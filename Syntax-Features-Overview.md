@@ -34,17 +34,17 @@ The following table lists available syntax features and the current status of th
 | **EXPRESSIONS**                      |                              |        |
 | Binary Operations                    | `a + b`, `2 * 3`, `a = b`    | ⚒      |
 | Unary Operations                     | `a++`                        | ⚒      |
-| Function Calls                       |                              | ⌛     |
+| Function Calls                       | `fn()`, `fn(a, b, c)`, ...   | ⌛     |
 | Property Access                      | `a.b.c`                      | ⚒      |
 |                                      |                              |        |
 | **LITERALS**                         |                              |        |
-| String Literals                      |                              | ⚒      |
-| Numeric Literals                     |                              | ⚒      |
-| Array Literals                       |                              | ⌛      |
+| String Literals                      | `""`, `"text"`, ...          | ⚒      |
+| Numeric Literals                     | `1`, `2`, ...                | ⚒      |
+| Array Literals                       | `[1, 2, 3]`, `[ ]`, ...      | ⌛      |
 |                                      |                              |        |
 | **PACKAGES**                         |                              |        |
-| Basic Import Statements              |                              | ⚒      |
-| Basic Export Statements              |                              | ⚒      |
+| Basic Import Statements              | `import "./file"`            | ⚒      |
+| Basic Export Statements              | `export varName`             | ⚒      |
 |                                      |                              |        |
 | **TYPES**                            |                              |        |
 | Array Type Expressions               | `Int[]`, `String[]`, …       | ⌛      |
